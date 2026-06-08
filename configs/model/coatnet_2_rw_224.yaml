@@ -1,0 +1,5 @@
+backbone_name: "coatnet_2_rw_224.sw_in12k"
+pretrained: true
+dropout: 0.3
+in_channels: ${data.pca_components}
+use_spectral_reducer: false
