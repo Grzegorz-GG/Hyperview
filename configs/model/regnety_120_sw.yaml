@@ -1,0 +1,5 @@
+backbone_name: "regnety_120.sw_in12k_ft_in1k"
+pretrained: true
+dropout: 0.3
+in_channels: ${data.pca_components}
+use_spectral_reducer: false

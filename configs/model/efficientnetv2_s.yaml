@@ -1,0 +1,5 @@
+backbone_name: "tf_efficientnetv2_s.in21k"
+pretrained: true
+dropout: 0.3
+in_channels: ${data.pca_components}
+use_spectral_reducer: false

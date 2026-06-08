@@ -1,0 +1,5 @@
+backbone_name: "resnext50_32x8d"
+pretrained: true
+dropout: 0.3
+in_channels: ${data.pca_components}
+use_spectral_reducer: false
